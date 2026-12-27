@@ -1,21 +1,308 @@
-<!DOCTYPE html><html lang="pt">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Horário da Radio Alma Gemea fm</title>
-<style>body{background:transparent;font-family:Georgia,serif;text-align:center}h1{color:#000000;background:transparent;transition:color .25s}h1:hover{color:#000000}.wrap{overflow-x:auto}table{margin:auto;border-spacing:5px;font-size:14px;font-weight:bold}th,td{border:2px solid black;border-radius:9px;padding:6px 12px;white-space:nowrap}th{background:#f3df83}.hora{background:#d7f58a}.livre{background:#ffa07a}.brasil{background:yellow}.lina{background:hotpink}.romeu{background:#987699}.candy{background:springgreen}.anabela{background:lightcoral}.gomez{background:#b0eeee}.ernesto{background:red}td.nome,td.livre{transition:background-color .25s,transform .25s}td.nome:hover,td.livre:hover{background:white;transform:scale(1.05);cursor:pointer}</style>
-</head>
-<body>
-<h1>🎙️ Horarios Da Radio Alma Gemea fm 🎧</h1>
-<div class="wrap">
-<table>
-<thead>
-<tr><th scope="col">PORTUGAL</th><th scope="col">SEGUNDA</th><th scope="col">TERÇA</th><th scope="col">QUARTA</th><th scope="col">QUINTA</th><th scope="col">SEXTA</th><th scope="col">SÁBADO</th><th scope="col">DOMINGO</th></tr></thead><tbody><tr><th scope="row" class="hora">08H - 10H</th><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">10H - 12H</th><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">12H - 14H</th><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">14H - 16H</th><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">16H - 18H</th><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">18H - 20H</th><td class="brasil nome">simba</td><td class="lina nome">LINA</td><td class="brasil nome">SIMBA</td><td class="lina nome">LINA</td><td class="brasil nome">M BRASIL</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">20H - 22H</th><td class="romeu nome">Mary</td><td class="romeu nome">teste</td><td class="candy nome">CANDY</td><td class="anabela nome">ANABELA</td><td class="candy nome">CANDY</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">22H - 00H</th><td class="gomez nome">GOMEZ</td><td class="ernesto nome">ERNESTO</td><td class="gomez nome">GOMEZ</td><td class="ernesto nome">ERNESTO</td><td class="gomez nome">GOMEZ</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-<tr><th scope="row" class="hora">00H - 02H</th><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td><td class="livre">LIVRE</td></tr>
-</tbody></table></div></body></html>
+<style>
+.container{
+ background:transparent;
+ height:600;
+ width:800px;
+ padding:5px;
+}
+.wrapper{
+ display:grid;
+ grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; 
+
+ grid-gap:5px;
+ 
+}
+.wrapper > div{
+ background:#bdffdf;
+ color:black;
+ padding:5px;
+ border-radius: 8px;
+ border: 2px solid black;
+ font-weight:900;
+ font-size:12px;
+ text-align: center;
+}
+#hora{
+background:#dfff94;
+
+}
+ #dayodd{
+ background:#2cdb00; 
+ 
+ }
+ #dayeven{
+ background:#EEDD82; 
+ 
+ }
+ 
+ #daylive{
+ background:#ffcd68; 
+ 
+ }
+ 
+ #daylive1{
+ background:#FFA07A; 
+ 
+ }
+ 
+ #daylive2{
+ background:#EE0000; 
+ 
+ }
+ 
+ #daylive3{
+ background:#EE799F; 
+ 
+ }
+ 
+ #daylive4{
+ background:#FFC125; 
+ 
+ }
+ 
+ #daylive5{
+ background:#8B658B; 
+ 
+ }
+ 
+ #daylive6{
+ background:#00FF00; 
+ 
+ }
+ 
+ #daylive7{
+ background:#afeeee; 
+ 
+ }
+ 
+ #daylive8{
+ background:#FFFF00; 
+ 
+ }
+#daylive9{
+ background:#FFFFFF; 
+ 
+ }
+#daylive10{
+ background:#CD853F; 
+ 
+ }
+#daylive11{
+ background:#FF0000; 
+ 
+ }
+#daylive12{
+ background:#fff700; 
+ 
+ }
+#daylive13{
+ background: #ff69b4; 
+ 
+ }
+#daylive14{
+ background: #FF00FF;
+
+ }
+#daylive15{
+ background: #0000FF;
+
+ }
+#daylive14{
+ background: #f08080;
+
+ }
+#daylive15{
+ background: #00BFFF;
+
+}
+#daylive16{
+ background: #00fa9a;
+.wrapper > div:nth-child(odd){
+
+ background: #bdffdf;}
+ 
+ h3 {
+ text-align:center;
+color:white;
+
+ background:#9e7600;
+}
+ p{
+ text-align:center;
+ color:white;
+
+ 
+ }
+.hcolor{
+background:#cccccc;
+}
+</style>
+
+
+
+<div class="container">
+
+ <h3><span style="font-size: 1.75rem;"> 🎤​🎧 HORARIO DA BORBOLETA 🎤​🎧​</span></h3></div></center><center><div class="container">
+<div class="wrapper">
+<div id="daylive"><span style="font-size: 14px;"> PORTUGAL</span></div>
+<div id="dayeven"><span style="font-size: 14px;">SEGUNDA</span></div>
+<div id="dayeven"><span style="font-size: 14px;">TERÇA</span></div>
+<div id="dayeven"><span style="font-size: 14px;">QUARTA</span></div>
+<div id="dayeven"><span style="font-size: 14px;">QUINTA</span></div>
+<div id="dayeven"><span style="font-size: 14px;">SEXTA</span></div>
+<div id="dayeven"><span style="font-size: 14px;">SABADO</span></div>
+<div id="dayeven"><span style="font-size: 14px;">DOMINGO</span></div>
+
+<div id="hora"><span style="font-size: 14px;">08H - 10H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+
+<div id="hora"><span style="font-size: 14px;">10H - 12H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+
+<div id="hora"><span style="font-size: 14px;">12H - 14H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+
+<div id="hora"><span style="font-size: 14px;">14H - 16H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+
+<div id="hora"><span style="font-size: 14px;">16H - 18H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+
+<div id="hora"><span style="font-size: 14px;">18H - 20H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive12" style="font-size: 14px;">M BRASIL<br></div>
+<div id="daylive13" style="font-size: 14px;">LINA<br></div>
+<div id="daylive12" style="font-size: 14px;">M BRASIL<br=""></br=""></div>
+<div id="daylive13" style="font-size: 14px;">LINA<br></div>
+<div id="daylive12" style="font-size: 14px;">M BRASIL<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+
+
+<div id="hora"><span style="font-size: 14px;">20H - 22H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive5" style="font-size: 14px;">ROMEU<br></div>
+<div id="daylive5" style="font-size: 14px;">ROMEU<br></div>
+<div id="daylive16" style="font-size: 14px;">CANDY<br></div>
+<div id="daylive14" style="font-size: 14px;">ANABELA<br></div>
+<div id="daylive16" style="font-size: 14px;">CANDY<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+ 
+ 
+<div id="hora"><span style="font-size: 14px;">22H - 00H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive7" style="font-size: 14px;">GOMEZ<br></div>
+<div id="daylive2" style="font-size: 14px;">ERNESTO<br></div>
+<div id="daylive7" style="font-size: 14px;">GOMEZ<br></div>
+<div id="daylive2" style="font-size: 14px;">ERNESTO<br></div>
+<div id="daylive7" style="font-size: 14px;">GOMEZ<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+
+<div id="hora"><span style="font-size: 14px;">00H - 02H </span><br><span style="font-size: 14px;"></span></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div>
+<div id="daylive1" style="font-size: 14px;">LIVRE<br></div></div></div></center></div>
+
+
+<style>
+.container{
+ background:transparent;
+ height:600;
+ width:800px;
+ padding:5px;
+}
+.wrapper{
+ display:grid;
+ grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; 
+
+ grid-gap:5px;
+ 
+}
+</style><div style="text-align: center;"><br>
+
+
+
+<style>
+.container{
+ background:transparent;
+ height:600;
+ width:800px;
+ padding:5px;
+}
+.wrapper{
+ display:grid;
+ grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; 
+
+ grid-gap:5px;
+ 
+}
+</style><div style="text-align: center;"><br>
+
+
+
+<style>
+.container{
+ background:transparent;
+ height:600;
+ width:800px;
+ padding:5px;
+}
+.wrapper{
+ display:grid;
+ grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; 
+
+ grid-gap:5px;
+ 
+}
+</style><div style="text-align: center;"><br>
+
+
+
+<style>
+.container{
+ background:transparent;
+ height:600;
+ width:800px;
+ padding:5px;
+}
+.wrapper{
+ display:grid;
+ grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr; 
+
+ grid-gap:5px;
+ 
+}
+</style><div style="text-align: center;"><br>
